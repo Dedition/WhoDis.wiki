@@ -53,3 +53,13 @@
 | user_id | integer | not null, foreign key |
 | content | text | not null |
 | channel_id | integer | not null, foreign key |
+
+
+## `friends`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| status | boolean | default: False |
+| user_id | integer | not null, foreign key |
+| friend_id | integer | not null, foreign key |
