@@ -1,4 +1,4 @@
-# User Experience - Login and Register
+# 1. User Experience - Login and Register
 
 ## Create
  
@@ -23,3 +23,16 @@
 
 * There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
 * New users will have a sign-up form and recurring users will have a log-in form
+
+# 2. Servers
+
+## Create 
+
+* As a logged in user, I can create a new server.
+
+## Read
+
+* As a logged in user, I can see all public servers
+* As a logged in user, I can see all servers I've joined
+* As a logged in user, I can see the contents of the very first server
+* As a logged in user, I can navigate all the servers within the accessible server list
