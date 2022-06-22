@@ -6,20 +6,18 @@
 * As a recurring user, I will be able to click a button to POST a log-in form
 * I will be navigated to the landing page upon successfully registering or logging in
 
-**Acceptance Criteria**:
+**Acceptance Criteria:**
 
 * There will be a button to be able to register a new user
 * Error messages will occur if invalid information has been attempted to POST for login and register form
 
 ## Read
 
-* As a signed out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page.
-
-* As a signed out user, if they have not entered valid credentials the application will let me know that they added invalid information.
-
+* As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page.
+* As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information.
 * Upon successful login, they will be navigated to the landing page and should see their profile icon, servers, (online) friends list and an inbox.
 
-**Acceptance Criteria**:
+**Acceptance Criteria:**
 
 * There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
 * New users will have a sign-up form and recurring users will have a log-in form
@@ -28,11 +26,29 @@
 
 ## Create 
 
-* As a logged in user, I can create a new server.
+* As a logged-in user, I can create a new server
+
+**Acceptance Criteria:**
+
+* There will be a button that allows a logged-in user to view a form that submits the request to create a new server.
 
 ## Read
 
-* As a logged in user, I can see all public servers
-* As a logged in user, I can see all servers I've joined
-* As a logged in user, I can see the contents of the very first server
-* As a logged in user, I can navigate all the servers within the accessible server list
+* As a logged-in user, I can see all public servers
+* As a logged-in user, I can see all servers I've joined
+* As a logged-in user, I can see the contents of the very first server
+* As a logged-in user, I can navigate all the servers within the accessible server list
+
+**Acceptance Criteria:** 
+
+* There will be a list of public servers viewable
+* There will be a button that allows a user to join a public server
+* There will be a button that allows for exploring of all public servers
+
+## Update
+
+* As a logged-in owner, I will be able to UPDATE the name of the server
+* As a logged-in owner, I will be able to remove users from my server
+* As a logged-in user, I will be able to UPDATE any comments made in the server
+* As a logged-in user, I will be. able to leave the serveer
+
