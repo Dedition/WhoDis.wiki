@@ -25,3 +25,4 @@
 | owner_id | integer | not null, foreign key |
 | dm_channel | boolean | default: False |
 | public | boolean | default: False |
+
