@@ -160,3 +160,40 @@
 
 * A logged-in user will be able to click on a button and delete their message(s)
 
+# 6. _Friends_
+
+### CREATE
+
+* As a logged-in user, I will be able to send a request to add a user
+
+**Acceptance Criteria:**
+
+* A button should appear when a logged-in user searches for a user and it should allow them to add a friend
+
+### READ
+
+* As a logged-in user, I will be able to see all my friends on a friend list
+* As a logged-in user, I will be able to see all my pending friend requests
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to click a button that allows them to view a list of their friend
+* A logged-in user will be able to click a button that allows them to view a list of their friend requests
+
+### UPDATE
+
+* As a logged-in user, I will be able to cancel any of my friend requests
+
+**Acceptance Criteria:**
+
+* A logged-in user will see a button that allows them to cancel their friend request
+
+### DELETE 
+
+* As a logged-in user, I will be able to DELETE a friend
+
+**Acceptance Criteria:**
+
+* A logged-in user should have the ability to DELETE the friend request 
+
+
