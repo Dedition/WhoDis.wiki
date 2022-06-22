@@ -1,12 +1,25 @@
+# User Experience
+
 ## Read
 
-* As a new user, I will automatically land on the splash page. To navigate to the login/sign-up page, there is a button to request the form URL.
+* As a signed out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page.
 
-* As a new user, if I have not entered valid credentials the application will inform me that my credentials are invalid.
+* As a signed out user, if they have not entered valid credentials the application will let me know that they added invalid information.
 
-* Upon successful login, I will be navigated to the home URL with all of my servers within a list and my archives of direct messages.
+* Upon successful login, they will be navigated to the landing page and should see their profile icon, servers, (online) friends list and an inbox.
 
 ## Acceptance Criteria:
 
-* New users will have a sign-up form and recurring users will have a log-in form.
-* There will be two separate buttons to submit either the sign-up form or the log-in form.
+* There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
+* New users will have a sign-up form and recurring users will have a log-in form
+
+## Create
+ 
+* As a first-time user, I will be able to click a button to POST a register form
+* As a recurring user, I will be able to click a button to POST a log-in form
+* I will be navigated to the landing page upon successfully registering or logging in
+
+Acceptance Criteria:
+
+* There will be a button to be able to register a new user
+* Error messages will occur if invalid information has been attempted to POST for login and register form
