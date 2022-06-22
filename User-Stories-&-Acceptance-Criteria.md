@@ -196,8 +196,6 @@
 
 * A logged-in user should have the ability to DELETE the friend request 
 
-************
-
 # 7. _User Profiles_
 
 ### CREATE
