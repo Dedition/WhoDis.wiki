@@ -15,8 +15,8 @@
 * DELETE /api/servers/:id - deletes a server
 
 ## server_users
-* POST /api/server_users - creates a user to server relationship
-* DELETE /api/server_users/:id - deletes a user to server relationship
+* POST /api/server_users - join a server
+* DELETE /api/server_users/:id - leave a server
 
 ## channels
 * GET /api/channels- returns all channels
