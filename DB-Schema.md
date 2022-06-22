@@ -26,3 +26,11 @@
 | dm_channel | boolean | default: False |
 | public | boolean | default: False |
 
+
+## `server_users`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
+| server_id | integer | not null, foreign key |
