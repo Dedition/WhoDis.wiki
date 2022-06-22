@@ -34,3 +34,22 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | server_id | integer | not null, foreign key |
+
+
+## `channels`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| name | string | not null |
+| server_id | integer | not null, foreign key |
+
+
+## `channel_messages`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
+| content | text | not null |
+| channel_id | integer | not null, foreign key |
