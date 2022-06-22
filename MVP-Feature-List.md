@@ -34,11 +34,11 @@
 
 ## **`BONUS FEATURES:`**
 
-# 1. Friends:
+### 1. Friends:
 * can add friend to friend list
 * can remove friend from friend list
 
-# 2. mentions:
+### 2. mentions:
 * mention other users in a message
 * mentioned messages notifications on server buttons and channels
 * mentioned messages are highlighted to the mentioned user
