@@ -1,5 +1,3 @@
-# API Documentation
-
 # API Endpoints
 ## users
 * GET /api/users/:id - returns a user's info
