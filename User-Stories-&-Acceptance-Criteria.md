@@ -86,3 +86,40 @@
 **Acceptance Criteria:**
 
 * A user will have access to view all channels within a public server
+
+## UPDATE
+
+* As a logged-in owner, I will be able to UPDATE the name of the channel
+
+**Acceptance Criteria:**
+
+* There is a button that'll allow you to change the channel name
+
+## DELETE 
+
+* A logged-in owner of the channel will be able to delete the channel and all of its contents
+
+# 4. _Direct messaging_
+
+## CREATE 
+
+* As a logged-in user, I can search and find another user to send a direct message to thus creating an inbox
+
+**Acceptance Criteria:**
+
+* A logged-in user should be able to enter another users username into an input field and receive a list of filtered names back
+* A logged-in user should be able to view and click a button next to the users name that will allow them to send a message to the user
+
+## UPDATE
+
+* As a logged-in user, I can update the name of the inbox
+
+**Acceptance Criteria:**
+
+* A logged-in user should be able to enter an inbox available to them and a user they're connected with and update the name of the inbox
+
+## DELETE 
+
+**Acceptance Criteria:**
+
+* A logged-in user who sends a direct message, should see a button that allows them to delete their message
