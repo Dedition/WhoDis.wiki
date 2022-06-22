@@ -1,6 +1,6 @@
 # 1. _User Experience - Login and Register_
 
-## CREATE
+### CREATE
  
 * As a first-time user, I will be able to click a button to POST a register form
 * As a recurring user, I will be able to click a button to POST a log-in form
@@ -11,7 +11,7 @@
 * There will be a button to be able to register a new user
 * Error messages will occur if invalid information has been attempted to POST for login and register form
 
-## READ
+### READ
 
 * As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page.
 * As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information.
@@ -24,7 +24,7 @@
 
 # 2. _Servers_
 
-## CREATE
+### CREATE
 
 * As a logged-in user, I can create a new server
 
@@ -32,7 +32,7 @@
 
 * There will be a button that allows a logged-in user to view a form that submits the request to create a new server.
 
-## READ
+### READ
 
 * As a logged-in user, I can see all public servers
 * As a logged-in user, I can see all servers I've joined
@@ -45,7 +45,7 @@
 * There will be a button that allows a user to join a public server
 * There will be a button that allows for exploring of all public servers
 
-## UPDATE
+### UPDATE
 
 * As a logged-in owner, I will be able to UPDATE the name of the server
 * As a logged-in user, I will be able to UPDATE any comments made in the server
@@ -57,7 +57,7 @@
 * There will be a button to bring up a form that allows the owner to change the server banner
 * There will be a button that allows a user to leave the server
 
-## DELETE 
+### DELETE 
 
 * As a logged-in owner, I will be able to DELETE the server and all of its contents
 * As a logged-in owner, I will be able to DELETE any comment in the server
@@ -70,7 +70,7 @@
 
 # 3. _Channels_
 
-## CREATE
+### CREATE
 
 * As a logged-in owner, I can create a channel
 
@@ -78,7 +78,7 @@
 
 * There will be a button that will allow an owner to create a channel
 
-## READ
+### READ
 
 * As a logged-in user, I will be shown a list of channels from any server I select
 * As a logged-in user, I will have access to all channels and their contents
@@ -87,7 +87,7 @@
 
 * A user will have access to view all channels within a public server
 
-## UPDATE
+### UPDATE
 
 * As a logged-in owner, I will be able to UPDATE the name of the channel
 
@@ -95,13 +95,13 @@
 
 * There is a button that'll allow you to change the channel name
 
-## DELETE 
+### DELETE 
 
 * A logged-in owner of the channel will be able to delete the channel and all of its contents
 
 # 4. _Direct messaging_
 
-## CREATE 
+### CREATE 
 
 * As a logged-in user, I can search and find another user to send a direct message to thus creating an inbox
 
@@ -110,7 +110,7 @@
 * A logged-in user should be able to enter another users username into an input field and receive a list of filtered names back
 * A logged-in user should be able to view and click a button next to the users name that will allow them to send a message to the user
 
-## UPDATE
+### UPDATE
 
 * As a logged-in user, I can update the name of the inbox
 
@@ -118,7 +118,7 @@
 
 * A logged-in user should be able to enter an inbox available to them and a user they're connected with and update the name of the inbox
 
-## DELETE 
+### DELETE 
 
 * As a logged-in user should
 
@@ -128,7 +128,7 @@
 
 # 5. _Live messaging_
 
-## CREATE
+### CREATE
 
 * As a logged-in user who is in a server, I can create a message and POST it to the channel
 
@@ -136,7 +136,7 @@
 
 * A logged-in user will be able to click on a channel to POST a message 
 
-## READ 
+### READ 
 
 * As a logged-in user, I can view all incoming and outgoing messages from a channel
 
@@ -144,7 +144,7 @@
 
 * A logged-in user will be able to click and enter into a channel and see all the contents therein
 
-## UPDATE 
+### UPDATE 
 
 * As a logged-in user, I can UPDATE/edit any message I post
 
@@ -152,7 +152,7 @@
 
 * A logged-in user will be able to view a button that allows them to edit their sent message
 
-## DELETE 
+### DELETE 
 
 * As a logged-in user, I will be able to delete all my messages
 
