@@ -196,4 +196,31 @@
 
 * A logged-in user should have the ability to DELETE the friend request 
 
+************
 
+# 7. _User Profiles_
+
+### CREATE
+
+* As a logged-in user, I will be able to see a user profile upon successful account creation
+
+**Acceptance Criteria:**
+
+* A new user should be able to see a user profile upon account creation
+
+### READ
+
+* As a logged-in user, I will be able to navigate to my own and other user profiles
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to navigate to view their own user profile
+* A logged-in user will be able to navigate to view other user profiles by clicking their names
+
+### UPDATE
+
+* As a logged-in user, I will be able to add more information about myself to my own user profile
+
+**Acceptance Criteria:**
+
+* A logged-in user will see a button that allows them to bring up a form to UPDATE their user profile
