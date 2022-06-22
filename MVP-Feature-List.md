@@ -1,8 +1,17 @@
-## Servers
-* As a logged in user, the user can create their own personal servers.
 
-* Owners can delete/edit their own servers.
+**`WhoDis?`**, a Discord clone, is a messaging application that allows users to join different severs and communicate with one through the servers, as well as through live chat and direct messaging.
 
-* Users can join servers by search or invite link
 
-* Users can leave a server.
+## 1. Hosting on Heroku
+
+## 2. User Account Creation/Login/Demo Login:
+* Users can sign up and sign in/log out.
+* Users can use a demo login to test-run the site.
+* Logged-in Users can access server chat, direct messages, and server functions
+
+## 3. Servers
+* Logged-in Users can create servers
+* Servers can be public or private
+* Server creators can update or destroy servers
+* Members of a server can post in the server
+* Logged-in Users can join/leave servers.
