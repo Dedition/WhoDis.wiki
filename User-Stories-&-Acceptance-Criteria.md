@@ -120,6 +120,43 @@
 
 ## DELETE 
 
+* As a logged-in user should
+
 **Acceptance Criteria:**
 
 * A logged-in user who sends a direct message, should see a button that allows them to delete their message
+
+# 5. _Live messaging_
+
+## CREATE
+
+* As a logged-in user who is in a server, I can create a message and POST it to the channel
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to click on a channel to POST a message 
+
+## READ 
+
+* As a logged-in user, I can view all incoming and outgoing messages from a channel
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to click and enter into a channel and see all the contents therein
+
+## UPDATE 
+
+* As a logged-in user, I can UPDATE/edit any message I post
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to view a button that allows them to edit their sent message
+
+## DELETE 
+
+* As a logged-in user, I will be able to delete all my messages
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to click on a button and delete their message(s)
+
