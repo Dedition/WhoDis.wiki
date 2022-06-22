@@ -48,7 +48,6 @@
 ## Update
 
 * As a logged-in owner, I will be able to UPDATE the name of the server
-* As a logged-in owner, I will be able to remove users from my server
 * As a logged-in user, I will be able to UPDATE any comments made in the server
 * As a logged-in user, I will be able to leave the server
 
@@ -56,10 +55,16 @@
 
 * There will be a button to bring up a form that allows the owner to change the server name
 * There will be a button to bring up a form that allows the owner to change the server banner
-* There will be a button to bring up a form that allows the owner to remove a user
-* There will be a button to bring up a form that allows the owner to remove any comments in the server
+* There will be a button that allows a user to leave the server
 
 ## Delete 
 
 * As a logged-in owner, I will be able to DELETE the server and all of its contents
 * As a logged-in owner, I will be able to DELETE any comment in the server
+* As a logged-in owner, I will be able to DELETE/remove users from my server
+
+**Acceptance Criteria:**
+
+* There will be a button to bring up a form that allows the owner to remove a user
+* There will be a button to bring up a form that allows the owner to remove any comments in the server
+
