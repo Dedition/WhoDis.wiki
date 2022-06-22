@@ -26,6 +26,7 @@
 | dm_channel | boolean | default: False |
 | public | boolean | default: False |
 
+* owner_id references Users table
 
 ## `server_users`
 
@@ -35,6 +36,9 @@
 | user_id | integer | not null, foreign key |
 | server_id | integer | not null, foreign key |
 
+* user_id references Users table
+* server_id references Servers table
+
 
 ## `channels`
 
@@ -43,6 +47,8 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | server_id | integer | not null, foreign key |
+
+* server_id references Servers table
 
 
 ## `channel_messages`
@@ -54,6 +60,8 @@
 | content | text | not null |
 | channel_id | integer | not null, foreign key |
 
+* user_id references Users table
+* channel_id references Channels table
 
 ## `friends`
 
@@ -63,3 +71,6 @@
 | status | boolean | default: False |
 | user_id | integer | not null, foreign key |
 | friend_id | integer | not null, foreign key |
+
+* user_id references Users table
+* friend_id references Users table
