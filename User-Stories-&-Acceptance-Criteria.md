@@ -1,6 +1,6 @@
-# 1. User Experience - Login and Register
+# 1. _User Experience - Login and Register_
 
-## Create
+## CREATE
  
 * As a first-time user, I will be able to click a button to POST a register form
 * As a recurring user, I will be able to click a button to POST a log-in form
@@ -11,7 +11,7 @@
 * There will be a button to be able to register a new user
 * Error messages will occur if invalid information has been attempted to POST for login and register form
 
-## Read
+## READ
 
 * As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page.
 * As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information.
@@ -22,9 +22,9 @@
 * There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
 * New users will have a sign-up form and recurring users will have a log-in form
 
-# 2. Servers
+# 2. _Servers_
 
-## Create 
+## CREATE
 
 * As a logged-in user, I can create a new server
 
@@ -32,7 +32,7 @@
 
 * There will be a button that allows a logged-in user to view a form that submits the request to create a new server.
 
-## Read
+## READ
 
 * As a logged-in user, I can see all public servers
 * As a logged-in user, I can see all servers I've joined
@@ -45,7 +45,7 @@
 * There will be a button that allows a user to join a public server
 * There will be a button that allows for exploring of all public servers
 
-## Update
+## UPDATE
 
 * As a logged-in owner, I will be able to UPDATE the name of the server
 * As a logged-in user, I will be able to UPDATE any comments made in the server
@@ -57,7 +57,7 @@
 * There will be a button to bring up a form that allows the owner to change the server banner
 * There will be a button that allows a user to leave the server
 
-## Delete 
+## DELETE 
 
 * As a logged-in owner, I will be able to DELETE the server and all of its contents
 * As a logged-in owner, I will be able to DELETE any comment in the server
@@ -68,3 +68,21 @@
 * There will be a button to bring up a form that allows the owner to remove a user
 * There will be a button to bring up a form that allows the owner to remove any comments in the server
 
+# 3. _Channels_
+
+## CREATE
+
+* As a logged-in owner, I can create a channel
+
+**Acceptance Criteria:**
+
+* There will be a button that will allow an owner to create a channel
+
+## READ
+
+* As a logged-in user, I will be shown a list of channels from any server I select
+* As a logged-in user, I will have access to all channels and their contents
+
+**Acceptance Criteria:**
+
+* A user will have access to view all channels within a public server
