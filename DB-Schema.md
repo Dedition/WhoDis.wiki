@@ -20,7 +20,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | name | string | not null |
-| banner_url | string | not null |
+| banner_url | string | allow null |
 | server_icon_url | string | allow null |
 | owner_id | integer | not null, foreign key |
 | dm_channel | boolean | default: False |
