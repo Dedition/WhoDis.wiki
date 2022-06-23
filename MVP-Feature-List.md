@@ -35,13 +35,13 @@
 ## **`BONUS FEATURES:`**
 
 ### 1. Friends:
-* can add friend to friend list
-* can remove friend from friend list
+* Can add friend to friend list
+* Can remove friend from friend list
 
-### 2. mentions:
-* mention other users in a message
-* mentioned messages notifications on server buttons and channels
-* mentioned messages are highlighted to the mentioned user
+### 2. Mentions:
+* 'Mention' other users in a message
+* 'Mentioned' messages notifications on server buttons and channels
+* 'Mentioned' messages are highlighted to the mentioned user
 
 
 
