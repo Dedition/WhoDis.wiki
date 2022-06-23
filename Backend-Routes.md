@@ -16,6 +16,7 @@
 
 ## Server_Users
 * POST /api/server_users - Join a server
+* GET /api/server_users - Gets all users in a server
 * DELETE /api/server_users/:id - Leave a server
 
 ## Channels
