@@ -8,7 +8,7 @@
 * DELETE /api/session - Log out
 
 ## Servers
-* GET /api/servers - Returns all servers
+* GET /api/servers - Return all servers
 * GET /api/servers/:id - Returns a specific server
 * POST /api/servers - Creates a server
 * PATCH /api/servers/:id - Edits a server
@@ -19,7 +19,7 @@
 * DELETE /api/server_users/:id - Leave a server
 
 ## Channels
-* GET /api/channels- Returns all channels
+* GET /api/channels- Return all channels
 * GET /api/channels/:id - Returns a specific channel
 * POST /api/channels- Creates a channel
 * PATCH /api/channels/:id - Edits a channel
@@ -31,8 +31,8 @@
 * DELETE /api/messages/:id - Deletes a message
 
 ## Friends
-* GET /api/friends - Returns all user's friends
-* POST /api/friends - Adds a friend
+* GET /api/friends - Return all user's friends
+* POST /api/friends - Add a friend
 * DELETE /api/friends/:id - Remove a friends
 
 
