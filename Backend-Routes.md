@@ -1,39 +1,39 @@
 # API Endpoints
-## users
-* GET /api/users/:id - returns a user's info
-* POST /api/users - creates a user
+## Users
+* GET /api/users/:id - Returns a user's info
+* POST /api/users - Creates a user
 
-## session
-* POST /api/session - log in
-* DELETE /api/session - log out
+## Session
+* POST /api/session - Log in
+* DELETE /api/session - Log out
 
-## servers
-* GET /api/servers - returns all servers
-* GET /api/servers/:id - returns a specific server
-* POST /api/servers - creates a server
-* PATCH /api/servers/:id - edits a server
-* DELETE /api/servers/:id - deletes a server
+## Servers
+* GET /api/servers - Returns all servers
+* GET /api/servers/:id - Returns a specific server
+* POST /api/servers - Creates a server
+* PATCH /api/servers/:id - EEdits a server
+* DELETE /api/servers/:id - Deletes a server
 
-## server_users
-* POST /api/server_users - join a server
-* DELETE /api/server_users/:id - leave a server
+## Server_Users
+* POST /api/server_users - Join a server
+* DELETE /api/server_users/:id - Leave a server
 
-## channels
-* GET /api/channels- returns all channels
-* GET /api/channels/:id - returns a specific channel
-* POST /api/channels- creates a channel
-* PATCH /api/channels/:id - edits a channel
-* DELETE /api/channels/:id - deletes a channel
+## Channels
+* GET /api/channels- Returns all channels
+* GET /api/channels/:id - Returns a specific channel
+* POST /api/channels- Creates a channel
+* PATCH /api/channels/:id - Edits a channel
+* DELETE /api/channels/:id - Deletes a channel
 
-## channel_messages
-* POST /api/messages - creates a message
-* PATCH /api/messages/:id - edits a message
-* DELETE /api/messages/:id - deletes a message
+## Channel_messages
+* POST /api/messages - Creates a message
+* PATCH /api/messages/:id - Edits a message
+* DELETE /api/messages/:id - Deletes a message
 
-## friends
-* GET /api/friends - returns all user's friends
-* POST /api/friends - adds a friend
-* DELETE /api/friends/:id - remove a friends
+## Friends
+* GET /api/friends - Returns all user's friends
+* POST /api/friends - Adds a friend
+* DELETE /api/friends/:id - Remove a friends
 
 
 
