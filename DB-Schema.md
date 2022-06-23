@@ -3,7 +3,7 @@
 ![Screen Shot 2022-06-21 at 20 11 09](https://user-images.githubusercontent.com/87998262/174916673-48bed134-16f2-4477-b20e-586a00557489.png)
 
 
-##  `users`
+##  `Users`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -14,7 +14,7 @@
 | profile_pic_url | string | allow null |
 
 
-## `servers`
+##  `Servers`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -28,7 +28,7 @@
 
 * owner_id references Users table
 
-## `server_users`
+##  `Server_Users`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -40,7 +40,7 @@
 * server_id references Servers table
 
 
-## `channels`
+##  `Channels`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -51,7 +51,7 @@
 * server_id references Servers table
 
 
-## `channel_messages`
+##  `Channel_Messages`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -63,7 +63,7 @@
 * user_id references Users table
 * channel_id references Channels table
 
-## `friends`
+##  `Friends`
 
 | column name | data type | details |
 | ------- | --- | --- |
