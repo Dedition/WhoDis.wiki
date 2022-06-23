@@ -11,7 +11,7 @@
 * GET /api/servers - Returns all servers
 * GET /api/servers/:id - Returns a specific server
 * POST /api/servers - Creates a server
-* PATCH /api/servers/:id - EEdits a server
+* PATCH /api/servers/:id - Edits a server
 * DELETE /api/servers/:id - Deletes a server
 
 ## Server_Users
