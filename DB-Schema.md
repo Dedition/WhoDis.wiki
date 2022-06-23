@@ -24,7 +24,7 @@
 | server_icon_url | string | allow null |
 | owner_id | integer | not null, foreign key |
 | dm_channel | boolean | default: False |
-| public | boolean | default: False |
+| public | boolean | default: True |
 
 * owner_id references Users table
 
