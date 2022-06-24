@@ -160,6 +160,8 @@
 
 * A logged-in user will be able to click on a button and delete their message(s)
 
+### Stretch Goal
+
 # 6. _Friends_
 
 ### CREATE
@@ -195,6 +197,7 @@
 **Acceptance Criteria:**
 
 * A logged-in user should have the ability to DELETE the friend request 
+
 
 # 7. _User Profiles_
 
