@@ -29,6 +29,9 @@
 | owner_id | integer | not null, foreign key |
 | dm_channel | boolean | default: False |
 | public | boolean | default: True |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
 
 * owner_id references Users table
 
@@ -51,6 +54,8 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | server_id | integer | not null, foreign key |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 
 * server_id references Servers table
 
@@ -63,6 +68,8 @@
 | user_id | integer | not null, foreign key |
 | content | text | not null |
 | channel_id | integer | not null, foreign key |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 
 * user_id references Users table
 * channel_id references Channels table
@@ -73,8 +80,10 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | status | boolean | default: False |
-| user_id | integer | not null, foreign key |
-| friend_id | integer | not null, foreign key |
+| user1_id | integer | not null, foreign key |
+| user2_id | integer | not null, foreign key |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 
 * user_id references Users table
 * friend_id references Users table
