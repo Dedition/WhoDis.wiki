@@ -87,3 +87,21 @@
 
 * user_id references Users table
 * friend_id references Users table
+
+
+##  `DM_Server`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+
+##  `Direct_Messages`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
