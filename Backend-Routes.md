@@ -11,7 +11,7 @@
 * PATCH /api/servers/:id - Edits a server
 * DELETE /api/servers/:id - Deletes a server
 
-## Server_Users
+## Server_Members
 * POST /api/server_users - Join a server
 * GET /api/server_users - Gets all users in a server
 * DELETE /api/server_users/:id - Leave a server
