@@ -85,8 +85,8 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
-* user_id references Users table
-* friend_id references Users table
+* user1_id references Users table
+* user2_id references Users table
 
 
 ##  `DM_Server`
@@ -94,8 +94,13 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
+| user1_id | integer | not null, foreign key |
+| user2_id | integer | not null, foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
+* user1_id references Users table
+* user2_id references Users table
 
 
 ##  `Direct_Messages`
@@ -103,5 +108,11 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
+| chat_id | integer | not null, foreign key |
+| content | text | not null |
+| sender_id | integer | not null, foreign key |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
+* sender_id references Users table
+* chat_id references DM_Server table
