@@ -9,9 +9,13 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | username | string | not null |
-| hashed_password | string | not null, BINARY |
 | email | string | not null, unique |
 | profile_pic_url | string | allow null |
+| bio | text | allow null |
+| hashed_password | string | not null, BINARY |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
 
 
 ##  `Servers`
