@@ -160,7 +160,7 @@
 
 * A logged-in user will be able to click on a button and delete their message(s)
 
-### Stretch Goal
+# Stretch Goal
 
 # 6. _Friends_
 
