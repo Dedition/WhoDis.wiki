@@ -1,7 +1,4 @@
 # API Endpoints
-## Users
-* GET /api/users/:id - Returns a user's info
-* POST /api/users - Creates a user
 
 ## Session
 * POST /api/session - Log in
