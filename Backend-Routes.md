@@ -12,15 +12,15 @@
 * DELETE /api/servers/:id - Deletes a server
 
 ## Server_Members
-* POST /api/server_users - Join a server
-* GET /api/server_users - Gets all users in a server
-* DELETE /api/server_users/:id - Leave a server
+* POST /api/server_members - Join a server
+* GET /api/server_members - Gets all users in a server
+* DELETE /api/server_members/:id - Leave a server
 
 ## Channels
 * GET /api/channels- Return all channels
 * GET /api/channels/:id - Returns a specific channel
 * POST /api/channels- Creates a channel
-* PATCH /api/channels/:id - Edits a channel
+* PUT /api/channels/:id - Edits a channel
 * DELETE /api/channels/:id - Deletes a channel
 
 ## Channel_messages
