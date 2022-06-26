@@ -25,6 +25,7 @@
 
 ## Channel_messages
 * POST /api/messages - Creates a message
+* GET /api/messages - Reads a message
 * PATCH /api/messages/:id - Edits a message
 * DELETE /api/messages/:id - Deletes a message
 
