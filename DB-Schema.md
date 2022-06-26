@@ -1,5 +1,6 @@
 # Database Schema
-![Screenshot (127)](https://user-images.githubusercontent.com/99559369/175611637-f44bd5d0-bf79-49b2-a225-4f93992911e6.png)
+
+<img width="1054" alt="Screen Shot 2022-06-26 at 02 14 57" src="https://user-images.githubusercontent.com/87998262/175802038-b2ca85b0-d794-4917-8e50-ce5d08e12df9.png">
 
 
 
