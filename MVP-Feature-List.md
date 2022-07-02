@@ -21,27 +21,7 @@
 * Each channel has it's own distinct chat.
 * Server members can post in the server channels.
 
-## 5. Live Chat
-* Server members can communicate in real time with each other.
-* Users can delete/edit their own messages.
-* Web-socket successfully implemented and used.
-
-## 6. Direct messaging via private servers
-* Users can direct message other users if they share channel.
-* Users can delete/edit their own messages.
-
-## 7. Production README
-
-## **`BONUS FEATURES:`**
-
-### 1. Friends:
-* Can add friend to friend list
-* Can remove friend from friend list
-
-### 2. Mentions:
-* 'Mention' other users in a message
-* 'Mentioned' messages notifications on server buttons and channels
-* 'Mentioned' messages are highlighted to the mentioned user
+## 5. Production README
 
 
 
